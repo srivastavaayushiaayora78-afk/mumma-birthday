@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Mumma ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb,#a18cd1);
+    animation:bg 10s infinite alternate;
+}
+
+@keyframes bg{
+0%{filter:hue-rotate(0deg);}
+100%{filter:hue-rotate(40deg);}
+}
+
+.card{
+    width:700px;
+    max-width:90%;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 20px 40px rgba(0,0,0,.2);
+    animation:pop 1s ease;
+}
+
+@keyframes pop{
+0%{transform:scale(.5);opacity:0;}
+100%{transform:scale(1);opacity:1;}
+}
+
+h1{
+    font-size:50px;
+    color:#ff4081;
+    margin-bottom:20px;
+}
+
+h2{
+    color:#6a1b9a;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:20px;
+    color:#444;
+    line-height:1.8;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 35px;
+    font-size:18px;
+    border:none;
+    border-radius:50px;
+    background:#ff4081;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+    background:#d81b60;
+}
+
+.heart{
+    position:absolute;
+    bottom:-50px;
+    color:red;
+    font-size:25px;
+    animation:float 8s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0) rotate(0deg);
+opacity:1;
+}
+100%{
+transform:translateY(-110vh) rotate(360deg);
+opacity:0;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🎂 Happy Birthday Mumma ❤️</h1>
+
+<h2>My First Love, My Best Friend 💖</h2>
+
+<p>
+Dear Mumma,this is for you<br><br>
+
+Thank you for filling my life with endless love,
+care, strength, and happiness.
+Every smile I have today is because of you.
+
+You are my biggest inspiration,
+my greatest blessing,
+and the most beautiful person in my life.
+
+I pray that God blesses you with
+good health,
+lots of happiness,
+peace,
+and a long beautiful life.
+
+I love you more than words can ever express.
+
+❤️ Happy Birthday Mumma ❤️
+
+</p>
+
+<button onclick="showWish()">Click for a Surprise 🎁</button>
+
+</div>
+
+<script>
+
+function showWish(){
+alert("🎉 Happy Birthday Mumma! ❤️\n\n.Kabhi kaha nhi par ab kehna chahti hun, kya ho aap humare liye liye ,ye batana chahti hun..Aap ko rota dekh rooh kaanp jati hai, aap ko hasta dekh jaan me jaan aati hai.. Aap ke hone se lagta hai ,sari duniya hai, aap ke na hone ka khayal bhi , man ko darata hai.. Kehti nahi ho aap ,na jatati kabhi ho , par is duniya me sabse jyada , aap hi hume chahti ho .. Pyari si ho aap , chhoti si cheejo me khush hone vali, jab puchho ki kya chahiye , tab kuchh nhi batane vali.. Us kuchh nahi ka matlab , sab kucch mante hai hum.. Deni hai duniya ki sari khusiyan , jisse bhool jaye aap apne gam.. Ha janti hun ki app darti ho hume khone se , to ab aap thoda sa darna bhool jao , duniya kya kahegi iski parwaah na karke , phir se jeena seekh jao..Hum dono rahenge sath aapke ,ye batana chahti hun , kya ho aap humare liye ,ye jatana chahti hun... 💖");
+}
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=(Math.random()*3+5)+"s";
+
+heart.style.fontSize=(Math.random()*20+15)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+
+}
+
+setInterval(createHeart,250);
+
+</script>
+
+</body>
+</html>
